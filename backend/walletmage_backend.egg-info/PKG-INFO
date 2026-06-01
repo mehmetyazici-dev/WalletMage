@@ -3,7 +3,11 @@ Name: walletmage-backend
 Version: 0.1.0
 Summary: FastAPI backend for WalletMage.
 Requires-Python: >=3.11
+Requires-Dist: alembic>=1.13.0
 Requires-Dist: fastapi>=0.115.0
+Requires-Dist: psycopg[binary]>=3.2.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: sqlalchemy>=2.0.0
 Requires-Dist: uvicorn[standard]>=0.30.0
 Provides-Extra: dev
 Requires-Dist: httpx>=0.27.0; extra == "dev"
