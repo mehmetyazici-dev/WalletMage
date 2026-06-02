@@ -1,1 +1,21 @@
 MEMOEXPLANATION.md
+
+# Local secrets
+.env
+*.env
+!*.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Frontend
+node_modules/
+dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db

@@ -20,6 +20,7 @@ services:
       context: ./backend
     environment:
       DATABASE_URL: postgresql+psycopg://walletmage:walletmage@postgres:5432/walletmage
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Set JWT_SECRET_KEY before starting Docker Compose}
     ports:
       - "8000:8000"
     depends_on:
